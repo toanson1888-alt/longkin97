@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-layout">
+        <!-- Profile Section -->
+        <div class="container">
+            <header class="profile-header">
+                <img src="https://i.postimg.cc/2bdbkNgK/your-avatar.jpg" alt="Ảnh đại diện" class="profile-img">
+                <h1 class="name">NGUYỄN NGỌC LONG</h1>
+                <p class="position">Nhân Viên P. KD & P.R&D Homi Hulk</p>
+            </header>
+            <section class="social-links">
+                <a href="https://www.facebook.com/nguyenngoclong.nguyen" class="btn facebook" target="_blank" rel="noopener noreferrer">
+                    <span class="social-icon facebook-icon"></span>
+                    Facebook
+                </a>
+                <a href="https://zalo.me/0973488016" class="btn zalo" target="_blank" rel="noopener noreferrer">
+                    <span class="social-icon zalo-icon"></span>
+                    Zalo
+                </a>
+            </section>
+            <button id="message-toggle" class="btn message-toggle-btn">
+                <span class="send-icon"></span>
+                Gửi tin nhắn
+            </button>
+            <button id="gift-btn" class="gift-btn">Tặng quà</button>
+        </div>
+        
+        <!-- Chess Game Section -->
+        <div class="chess-container">
+            <h2>♔ Cờ Vua ♚</h2>
+            <p>Trắng đi trước - Bấm chọn quân rồi bấm ô đích</p>
+            <div class="board" id="board"></div>
+            <button class="reset-btn" id="reset-btn">↻ Làm mới</button>
+        </div>
+    </div>
+    <div class="message-popup" id="message-popup" aria-hidden="true">
+        <div class="message-popup-card">
+            <div class="message-popup-header">
+                <h2>Để lại lời nhắn</h2>
+                <button id="message-close" class="popup-close">×</button>
+            </div>
+            <input id="sender_name" type="text" class="message-input" placeholder="Tên người gửi" />
+            <textarea id="sender_message" class="message-textarea" rows="4" placeholder="Lời nhắn của bạn..."></textarea>
+            <button type="button" id="message-send" class="btn send-btn">
+                <span class="send-icon"></span>
+                Gửi tin nhắn
+            </button>
+        </div>
+    </div>
+    <canvas id="fireworks-canvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
